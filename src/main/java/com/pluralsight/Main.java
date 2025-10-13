@@ -6,18 +6,22 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner= new Scanner(System.in);
         System.out.println("Enter the first number: ");
-        int firstNumber = scanner.nextInt();
+        double num1 = scanner.nextDouble();
         System.out.println("Enter the second number: ");
-        int secondNumber = scanner.nextInt();
+        double num2 = scanner.nextDouble();
 
-        System.out.println("Possible Calculations: ");
-        System.out.println("(A)dd: " + firstNumber + secondNumber);
-        System.out.println("(S)ubtraction: " + (secondNumber - firstNumber));
-        System.out.println("(D)ivision: " + (secondNumber / firstNumber));
-        System.out.println("(M)ultiplication: " + (secondNumber * firstNumber));
+        System.out.println("\nPossible Calculations: ");
+        System.out.println("(A)dd: ");
+        System.out.println("(S)ubtract: ");
+        System.out.println("(D)ivide: ");
+        System.out.println("(M)ultiply: ");
 
         System.out.println("Please select an option: ");
         String option = scanner.next();
-        System.out.println("(M)ultiplication: " + (secondNumber * firstNumber));
+        double result = num1 * num2;
+        System.out.println("\n" + num1 + "*" + num2 + "=" + result);
+
+        scanner.close();
+
     }
 }
